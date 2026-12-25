@@ -19,6 +19,6 @@ $RECYCLE.BIN/
 *.ilk
 
 # Doxygen (локальная генерация документации)
-docs/generated/
+doxygen_out/
 html/
 latex/
