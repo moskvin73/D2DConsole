@@ -1,6 +1,6 @@
 ﻿# D2DConsole
 
-> 🔗 **[Перейти в репозиторий GitHub (исходный код и шаблон VS 2022)](https://github.com/moskvin73/D2DConsole)** · 📦 **[Скачать весь проект (.zip)](https://github.com/moskvin73/D2DConsole/tree/main/templates/D2DConsole%20Unicode%20Application%20(C++20).zip)**
+> 🔗 **[Перейти в репозиторий GitHub (исходный код и шаблон VS 2022)](https://github.com/moskvin73/D2DConsole)** · 📦 **[Скачать весь проект (.zip)](https://github.com/moskvin73/D2DConsole/raw/main/templates/D2DConsole%20Unicode%20Application%20(C%2B%2B20).zip)**
 
 **D2DConsole** — автономная header-only графическая консоль для Windows (C++20) на базе **Direct2D** и **DirectWrite** с поддержкой полноценного Unicode, цветных эмодзи, сворачиваемых блоков, кликабельных ссылок и встроенного поиска.
 
