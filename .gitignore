@@ -18,6 +18,7 @@ $RECYCLE.BIN/
 *.pdb
 *.ilk
 
-# Doxygen (если будете генерировать документацию локально)
+# Doxygen (локальная генерация документации)
+docs/generated/
 html/
 latex/
