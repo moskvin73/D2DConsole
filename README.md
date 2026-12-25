@@ -206,13 +206,12 @@ con.saveSettings();                    // Сохранить параметры 
 ```text
 D2DConsole/
 ├── include/
-│   ├── d2d_console.hpp            # Основная header-only консоль (Direct2D + DirectWrite)
-│   └── d2d_console_search.hpp     # Оверлей поиска в стиле Visual Studio
-├── examples/
-│   └── demo_all_features.cpp      # Демонстрация всех возможностей и форматов вывода
+│   ├── d2d_console.hpp                                # Основная header-only консоль (Direct2D + DirectWrite)
+│   └── d2d_console_search.hpp                         # Оверлей поиска в стиле Visual Studio
 ├── templates/
-│   └── VS2022_D2DConsole/         # Готовый шаблон проекта для Visual Studio 2022
-└── README.md
+│   └── D2DConsole Unicode Application (C++20).zip     # Готовый шаблон проекта для Visual Studio 2022
+├── LICENSE                                            # Лицензия MIT
+└── README.md                                          # Документация и примеры использования
 ```
 
 ## Лицензия
