@@ -1,0 +1,45 @@
+PROJECT_NAME           = "D2DConsole"
+PROJECT_NUMBER         = "1.0.0"
+PROJECT_BRIEF          = "Header-only C++20 графическая консоль для Windows (Direct2D + DirectWrite)"
+OUTPUT_DIRECTORY       = docs/generated
+
+ENABLED_SECTIONS       = LANG_RU
+OUTPUT_LANGUAGE        = Russian
+
+DOXYFILE_ENCODING      = UTF-8
+INPUT_ENCODING         = UTF-8
+
+INPUT                  = include README.md
+FILE_PATTERNS          = *.hpp *.h *.md
+RECURSIVE              = YES
+USE_MDFILE_AS_MAINPAGE = README.md
+
+EXTRACT_ALL            = NO
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = NO
+HIDE_UNDOC_MEMBERS     = YES
+HIDE_UNDOC_CLASSES     = YES
+JAVADOC_AUTOBRIEF      = YES
+QT_AUTOBRIEF           = YES
+BUILTIN_STL_SUPPORT    = YES
+
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = YES
+EXPAND_ONLY_PREDEF     = YES
+PREDEFINED             = _WIN32 \
+                         NOMINMAX \
+                         WIN32_LEAN_AND_MEAN \
+                         "CALLBACK=" \
+                         "WINAPI="
+
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+HTML_COLORSTYLE        = AUTO_DARK
+GENERATE_TREEVIEW      = YES
+SEARCHENGINE           = YES
+GENERATE_LATEX         = NO
+
+QUIET                  = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = NO
+WARN_IF_DOC_ERROR      = YES
